@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://static-deploy247.github.io/sitemap-index.xml

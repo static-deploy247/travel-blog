@@ -1,0 +1,10 @@
+<!DOCTYPE html><html> <head><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=/ko/"><title>Redirecting...</title><script>
+    const supported = ['ko', 'en', 'zh', 'ja', 'es', 'th', 'vi'];
+    const browserLangs = navigator.languages || [navigator.language];
+    let target = 'ko';
+    for (const bl of browserLangs) {
+      const code = bl.slice(0, 2).toLowerCase();
+      if (supported.includes(code)) { target = code; break; }
+    }
+    window.location.replace('/' + target + '/');
+  </script></head> <body> <p>Redirecting to <a href="/ko/">/ko/</a>...</p> </body></html>
